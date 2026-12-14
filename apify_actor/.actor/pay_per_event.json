@@ -1,0 +1,14 @@
+{
+  "actor_start": {
+    "eventTitle": "Actor Run Initialized",
+    "eventPriceUsd": 0.01
+  },
+  "pricing_page_extracted": {
+    "eventTitle": "SaaS Pricing Page Extracted",
+    "eventPriceUsd": 0.02
+  },
+  "signal_extracted": {
+    "eventTitle": "B2B Pain-Point / Signal Extracted",
+    "eventPriceUsd": 0.005
+  }
+}

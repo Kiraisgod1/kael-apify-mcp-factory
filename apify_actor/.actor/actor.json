@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "kael-b2b-market-pricing-intel",
+  "title": "B2B SaaS Pricing Monitor, Reddit Pain-Point & HN Signal Miner",
+  "description": "Extract live SaaS pricing tiers/hashes, mine high-intent B2B buying signals on Reddit, and pull HackerNews B2B automation leads in structured JSON.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "usesStandbyMode": false,
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "pricing": {
+    "pricingModel": "PAY_PER_EVENT",
+    "payPerEvent": "./pay_per_event.json"
+  }
+}
