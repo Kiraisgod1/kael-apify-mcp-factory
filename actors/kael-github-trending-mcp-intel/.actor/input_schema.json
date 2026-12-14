@@ -1,0 +1,41 @@
+{
+  "title": "GitHub High-Velocity Repo Intel Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "topicQuery": {
+      "title": "GitHub Search Topic Query",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Search topic or query string (e.g. mcp-server, ai-agent, fastmcp, n8n).",
+      "default": "mcp-server OR fastmcp OR ai-agent"
+    },
+    "daysBack": {
+      "title": "Created Within Last N Days",
+      "type": "integer",
+      "editor": "number",
+      "description": "Window in days for repository creation date filtering.",
+      "default": 90,
+      "minimum": 1,
+      "maximum": 365
+    },
+    "minStars": {
+      "title": "Minimum Stars",
+      "type": "integer",
+      "editor": "number",
+      "description": "Minimum GitHub star count threshold.",
+      "default": 20,
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "limit": {
+      "title": "Max Repositories",
+      "type": "integer",
+      "editor": "number",
+      "description": "Maximum number of repository intelligence records to return.",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 50
+    }
+  }
+}

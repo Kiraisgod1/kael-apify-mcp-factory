@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "kael-github-trending-mcp-intel",
+  "title": "GitHub High-Velocity AI, MCP & Agent Repo Intel",
+  "description": "Discover fast-growing open-source AI, MCP server, and multi-agent repositories on GitHub with computed stars/day velocity, topics, homepage URLs, and owner metadata.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "usesStandbyMode": false,
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "pricing": {
+    "pricingModel": "PAY_PER_EVENT",
+    "payPerEvent": "./pay_per_event.json"
+  }
+}

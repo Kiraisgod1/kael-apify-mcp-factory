@@ -1,0 +1,32 @@
+{
+  "title": "Remote AI & Tech Jobs Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keywords": {
+      "title": "Role / Skill Keywords",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Filter remote jobs matching any of these keywords (e.g. ai, llm, python, agent, automation).",
+      "default": ["ai", "python", "llm", "automation", "engineer"]
+    },
+    "minSalaryUsd": {
+      "title": "Minimum Annual Salary (USD)",
+      "type": "integer",
+      "editor": "number",
+      "description": "Minimum parsed annual salary in USD (0 returns all matching jobs including unlisted salaries).",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 500000
+    },
+    "limit": {
+      "title": "Max Jobs to Return",
+      "type": "integer",
+      "editor": "number",
+      "description": "Maximum number of structured job records to output.",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 200
+    }
+  }
+}

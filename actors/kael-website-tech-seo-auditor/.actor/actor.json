@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "kael-website-tech-seo-auditor",
+  "title": "SaaS Tech-Stack, Pricing & SEO Metadata Auditor",
+  "description": "Detect frontend frameworks, analytics, payment providers (Stripe, Paddle), backend stack, SEO/Schema/OG metadata, prices, and public social/email leads from any list of URLs.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "usesStandbyMode": false,
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "pricing": {
+    "pricingModel": "PAY_PER_EVENT",
+    "payPerEvent": "./pay_per_event.json"
+  }
+}

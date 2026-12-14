@@ -1,0 +1,10 @@
+{
+  "actor_start": {
+    "eventTitle": "Actor Run Initialized",
+    "eventPriceUsd": 0.01
+  },
+  "site_audited": {
+    "eventTitle": "Website Tech & SEO Audited",
+    "eventPriceUsd": 0.02
+  }
+}

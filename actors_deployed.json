@@ -1,0 +1,20 @@
+{
+  "kael-remote-ai-jobs-scraper": {
+    "actor_id": "NUcaL6p3PLX2G7XAY",
+    "run_id": "8iXzwaQcqdUdHyUo5",
+    "items": 5,
+    "url": "https://console.apify.com/actors/NUcaL6p3PLX2G7XAY"
+  },
+  "kael-github-trending-mcp-intel": {
+    "actor_id": "29FhPmwif5amNzol1",
+    "run_id": "66quw7K6SUjSU6hOe",
+    "items": 5,
+    "url": "https://console.apify.com/actors/29FhPmwif5amNzol1"
+  },
+  "kael-website-tech-seo-auditor": {
+    "actor_id": "YjfhGIHEUdkztogSQ",
+    "run_id": "zMmWGVYH1hltxQ05k",
+    "items": 2,
+    "url": "https://console.apify.com/actors/YjfhGIHEUdkztogSQ"
+  }
+}

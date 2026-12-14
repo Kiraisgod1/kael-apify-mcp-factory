@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "kael-remote-ai-jobs-scraper",
+  "title": "Remote AI & Tech High-Salary Jobs Scraper",
+  "description": "Extract real-time remote AI, LLM, Python, and Tech jobs with salary ranges, tags, company names, and direct apply links from RemoteOK, Remotive, and Arbeitnow.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "usesStandbyMode": false,
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "pricing": {
+    "pricingModel": "PAY_PER_EVENT",
+    "payPerEvent": "./pay_per_event.json"
+  }
+}

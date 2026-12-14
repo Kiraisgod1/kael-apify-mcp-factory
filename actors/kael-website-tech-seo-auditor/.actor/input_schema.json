@@ -1,0 +1,14 @@
+{
+  "title": "Website Tech-Stack & SEO Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target Website URLs",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Public website or SaaS pricing URLs to audit for tech stack, SEO tags, and pricing.",
+      "default": ["https://apify.com", "https://supabase.com", "https://groq.com"]
+    }
+  }
+}

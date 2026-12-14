@@ -1,0 +1,10 @@
+{
+  "actor_start": {
+    "eventTitle": "Actor Run Initialized",
+    "eventPriceUsd": 0.01
+  },
+  "repo_extracted": {
+    "eventTitle": "GitHub Trending Repo Extracted",
+    "eventPriceUsd": 0.005
+  }
+}
