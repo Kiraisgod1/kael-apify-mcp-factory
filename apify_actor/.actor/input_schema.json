@@ -34,6 +34,8 @@
     "limit": {
       "title": "Max Results per Source",
       "type": "integer",
+      "editor": "number",
+      "description": "Maximum number of intelligence records to return per source.",
       "default": 15,
       "minimum": 1,
       "maximum": 50
