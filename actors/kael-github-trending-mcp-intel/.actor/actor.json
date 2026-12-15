@@ -11,5 +11,6 @@
   "pricing": {
     "pricingModel": "PAY_PER_EVENT",
     "payPerEvent": "./pay_per_event.json"
-  }
+  },
+  "output": "./output_schema.json"
 }

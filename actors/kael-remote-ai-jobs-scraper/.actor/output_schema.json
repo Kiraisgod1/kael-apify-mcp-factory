@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Remote AI & Tech Jobs Results",
+  "description": "Default dataset items produced by this Kael intelligence Actor.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Dataset Items",
+      "description": "Structured JSON records saved in the default Apify dataset.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
