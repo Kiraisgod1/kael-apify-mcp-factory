@@ -1,5 +1,8 @@
 # Kael B2B Market & Pricing Intelligence Factory (Plan 1)
 
+[![M8ven Trust Score](https://m8ven.ai/badge/mcp/kiraisgod1/kael-apify-mcp-factory)](https://m8ven.ai/mcp/kiraisgod1/kael-apify-mcp-factory?s=readme)
+[![Firefox Add-on](https://img.shields.io/badge/Firefox%20AMO-Kael%20SaaS%20X--Ray-FF7139?logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/kael-saas-xray-inspector/)
+
 Tri-channel `$0` monetization engine:
 1. **Apify Store Actor (`apify_actor/`)** — Pay-Per-Event (`$0.01/run + $0.02/pricing page + $0.005/signal`) or `$19/mo` rental. Payouts via **Payoneer / Wise / PayPal / Bank**.
 2. **RapidAPI / Self-Serve REST API (`api_server.py`)** — Deploy on **Render (`render.yaml`)** + 5-min **GitHub Actions Wake-Lock**. Payouts via **PayPal / Bank**.
